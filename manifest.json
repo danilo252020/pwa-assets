@@ -1,0 +1,20 @@
+{
+  "name": "TJD3S",
+  "short_name": "TJD3S",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1522",
+  "theme_color": "#0f1522",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/danilo252020/pwa-assets/main/fundacentro-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/danilo252020/pwa-assets/main/fundacentro-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
